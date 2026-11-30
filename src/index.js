@@ -1,37 +1,13 @@
 
 const TELEGRAM_LINKS = [
-  "https://t.me/sfsdfgsf23",
-  "https://t.me/Farah16882",
-  "https://t.me/Asma0381",
-  "https://t.me/Karimi99968",
-  "https://t.me/Lina000431314",
-  "https://t.me/Amina1122222",
-  "https://t.me/Leila75543",
   "https://t.me/siasnni881",
-  "https://t.me/Farah16888",
-  "https://t.me/Asma2561",
-  "https://t.me/Karimi43221",
-  "https://t.me/Lina000421314",
-  "https://t.me/Amina1122444",
-  "https://t.me/Leila7657",
-  "https://t.me/Fg199925",
-  "https://t.me/Farah18888",
-  "https://t.me/Asma3761",
-  "https://t.me/Karimi332221",
-  "https://t.me/Lina000561314",
-  "https://t.me/Amina1122555",
-  "https://t.me/Leila96774",
-  "https://t.me/sdasdas565",
-  "https://t.me/Farah88888888",
-  "https://t.me/Asma1924",
-  "https://t.me/Karimi88482",
-  "https://t.me/Lina451314",
-  "https://t.me/Amina1122332",
-  "https://t.me/Leila44652",
   "https://t.me/Karimi77871",
-  "https://t.me/Amina1122111",
-  "https://t.me/PromoWork67",
-  "https://t.me/Fg199925"
+  "https://t.me/sfsdfgsf23",
+  "https://t.me/Karimi332221",
+  "https://t.me/sdasdas565",
+  "https://t.me/Karimi99968",
+  "https://t.me/Fg199925",
+  "https://t.me/Karimi43221"
 ];
 
 export class GlobalCounter {
