@@ -7,6 +7,7 @@ const TELEGRAM_LINKS = [
   "https://t.me/sfsdfgsf23",
   "https://t.me/natasa168988",
   "https://t.me/siasnni881"
+  "https://t.me/natasa168999"
 ];
 
 export class GlobalCounter {
